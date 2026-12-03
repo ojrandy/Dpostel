@@ -75,6 +75,6 @@ export const SOCIAL = {
 
 // Smartsupp live chat widget key (public: it ships in the page). Loaded on the public site only by
 // src/services/liveChat.ts. Set to '' to turn the chat off.
-export const SMARTSUPP_KEY = '5a32bb1972bf9efcc00d4ca6a0c21a6ddb5e64d6';
+export const SMARTSUPP_KEY = 'd6025891c95d8a60b877614efb334c4573d4f984';
 
 export type SocialNetwork = keyof typeof SOCIAL;
