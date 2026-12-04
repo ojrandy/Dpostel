@@ -60,10 +60,19 @@ export const TRACKING_ID_EXAMPLE = `${TRACKING_PREFIX}7K2M9P`;
 // Non-tracking references (tickets, invoices, seals) start with this, e.g. GW-TKT-123456.
 export const REFERENCE_PREFIX = 'GW';
 
-// TBD: supplied by the owner.
-export const PHONE = '';
+// Supplied by the owner (2026-12-04). WhatsApp is still TBD: '' keeps it hidden.
+export const PHONE = '+1 (619) 354-2265';
 export const WHATSAPP = '';
-export const HQ_ADDRESS = '';
+// Head office = the owner's "Address 1".
+export const HQ_ADDRESS = '2358 University Ave, San Diego, CA 92104, United States';
+
+// Other offices, exactly as supplied. Shown on the Contact page under the head office.
+// Don't add a postal code the owner hasn't given (Winnipeg has none yet).
+export const OFFICES: ReadonlyArray<{ city: string; address: string }> = [
+  { city: 'Denver', address: '2443 S University Blvd, Denver, CO 80210, United States' },
+  { city: 'Winnipeg', address: '1146 Redona Street, Winnipeg, Manitoba, Canada' },
+  { city: 'Frankfurt', address: 'Wildunger Straße 1b, 60487 Frankfurt, Germany' },
+];
 
 export const SOCIAL = {
   facebook: '',

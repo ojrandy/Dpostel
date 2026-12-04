@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 import { useAdminData } from '../context/AdminDataContext';
 import { useCompanyContact } from '../utils/useCompanyContact';
-import { COMPANY_SHORT, LEGAL_NAME, TRACKING_ID_EXAMPLE } from '../config/brand';
+import { COMPANY_SHORT, LEGAL_NAME, OFFICES, TRACKING_ID_EXAMPLE } from '../config/brand';
 import { api } from '../services/api';
 import { BreakableEmail } from '../components/BreakableEmail';
 import { GATEWAYS, getGateway } from '../data/gateways';
@@ -334,6 +334,16 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate, initialGat
                   </div>
                 </div>
               )}
+
+              {OFFICES.map((office) => (
+                <div className="contact-channel-item" key={office.city}>
+                  <div className="channel-icon icon-sky"><MapPin size={22} /></div>
+                  <div>
+                    <small>{office.city} office</small>
+                    <p>{office.address}</p>
+                  </div>
+                </div>
+              ))}
 
               <div className="emergency-box">
                 <div className="em-head">

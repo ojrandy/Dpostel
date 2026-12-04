@@ -154,8 +154,8 @@ Only open items are listed. Numbers are kept stable because code and docs refer 
 
 | # | Item | Needed for |
 |---|---|---|
-| 2 | **Phone number(s) + WhatsApp number.** `PHONE` and `WHATSAPP` in `brand.ts` are empty, so the UI hides them. Never invent them (PROMPTS.md Prompt O). | 1.1, 3.1, 3.10 |
-| 3 | **Head-office / registered-office address** (and any regional offices). `HQ_ADDRESS` is empty and hidden. | 1.1, 3.10, 6.4 |
+| 2 | **WhatsApp number.** Phone is set (+1 (619) 354-2265). `WHATSAPP` in `brand.ts` is empty, so the UI hides it. Never invent it (PROMPTS.md Prompt O). Confirm whether the phone number is also on WhatsApp. | 1.1, 3.1, 3.10 |
+| 3 | **Confirm head office and registered office.** `HQ_ADDRESS` = San Diego (owner's Address 1, assumed HQ); Denver, Winnipeg and Frankfurt are listed as offices. Winnipeg has no postal code yet. Say if the registered office differs. | 1.1, 3.10, 6.4 |
 | 4 | Confirm the global gateway list (CONTENT.md §9), live on Home, Locations and Contact from `src/data/gateways.ts`. Includes the Tokyo (NRT), Seoul (ICN), Chicago (ORD) and Miami (MIA) gateways and their lanes NRT–LAX, ICN–FRA, ORD–LHR, ORD–PVG, MIA–GRU. | 2.1 |
 | 5 | Year founded / real stats (shipments, countries, years), or approve keeping the stat blocks removed. Home shows only 24/7, "1 tracking ID", "5 continents" and modes. | 3.2, 3.4 |
 | 6 | Real customer testimonials + permission (Option B, CONTENT §2.10). Home shows "Our commitments". | 3.14 |
@@ -198,6 +198,7 @@ Only open items are listed. Numbers are kept stable because code and docs refer 
 | 63 | **Company number and registered office.** A UK "Ltd" normally has to show its registered name, number, registered office and place of registration on its website and documents. Owner, 2026-10-30: leave empty for now, so nothing is shown. | L, 3.1, 3.11, 3.12 |
 
 ## Decisions log
+| 2026-12-04 | Owner supplied phone and four office addresses. Phone → `PHONE`; San Diego → `HQ_ADDRESS` (footer, Legal, PDFs, Contact); Denver, Winnipeg, Frankfurt → `OFFICES` (Contact page). WhatsApp still hidden. |
 | Date | Decision |
 |---|---|
 | 2026-10-30 | **Dpost Services launch (owner):** name and legal name Dpost Services, short name Dpost Services (never just "GAW"); tagline "Speed Logistics. Delivered Worldwide." (U+2022 bullets, as printed on the logo); dpostservices.com (`www.` → root); info@dpostservices.com; tracking ID `GW` + 6 characters = 8 (2 letters, never `QR`); references `GW-TKT/INV/SL-######`, quotes keep `QR-YYYY-#####`; palette, fonts, layout, photos and every feature unchanged; new repo with fresh history, new Hostinger app, new empty DB `gawparcel.db` in `/home/<user>/gawparcel-data/`, new admin credentials; package `dpost-services`. |
@@ -238,6 +239,7 @@ Only open items are listed. Numbers are kept stable because code and docs refer 
 |---|---|---|
 | 2026-10-30 | **Dpost Services launch** | See below. |
 | 2026-12-01 | cPanel hosting | `app.cjs` Passenger startup file (CommonJS shim that imports the ES-module server); DEPLOYMENT.md §3a for cPanel/CloudLinux. Verified: build passes, `node app.cjs` serves `/` and `/api/health`. |
+| 2026-12-04 | content: contact details | Phone, head office and three regional offices added to `brand.ts`; Contact page lists the offices. Build passes. |
 
 ### 2026-10-30 Dpost Services launch
 - **P1 (L.1):** branch `gaw`; launch plan (`PROMPTS.md`) and the logo source `images/dpost-services-logo.png` committed; every git remote removed from the local clone (`git remote -v` is empty); baseline `npm run build` and `npm test` recorded; old-brand inventory kept in chat only.
