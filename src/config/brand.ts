@@ -60,9 +60,9 @@ export const TRACKING_ID_EXAMPLE = `${TRACKING_PREFIX}7K2M9P`;
 // Non-tracking references (tickets, invoices, seals) start with this, e.g. GW-TKT-123456.
 export const REFERENCE_PREFIX = 'GW';
 
-// Supplied by the owner (2026-12-04). WhatsApp is still TBD: '' keeps it hidden.
+// Supplied by the owner (2026-12-04). Same number is on WhatsApp (owner confirmed).
 export const PHONE = '+1 (619) 354-2265';
-export const WHATSAPP = '';
+export const WHATSAPP = '+1 (619) 354-2265';
 // Head office = the owner's "Address 1".
 export const HQ_ADDRESS = '2358 University Ave, San Diego, CA 92104, United States';
 

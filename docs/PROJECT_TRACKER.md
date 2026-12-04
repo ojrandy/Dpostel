@@ -154,8 +154,7 @@ Only open items are listed. Numbers are kept stable because code and docs refer 
 
 | # | Item | Needed for |
 |---|---|---|
-| 2 | **WhatsApp number.** Phone is set (+1 (619) 354-2265). `WHATSAPP` in `brand.ts` is empty, so the UI hides it. Never invent it (PROMPTS.md Prompt O). Confirm whether the phone number is also on WhatsApp. | 1.1, 3.1, 3.10 |
-| 3 | **Confirm head office and registered office.** `HQ_ADDRESS` = San Diego (owner's Address 1, assumed HQ); Denver, Winnipeg and Frankfurt are listed as offices. Winnipeg has no postal code yet. Say if the registered office differs. | 1.1, 3.10, 6.4 |
+| 3 | **Winnipeg postal code.** Office is listed without one; add it to `OFFICES` in `brand.ts` when known. Never guess it. | 3.10 |
 | 4 | Confirm the global gateway list (CONTENT.md §9), live on Home, Locations and Contact from `src/data/gateways.ts`. Includes the Tokyo (NRT), Seoul (ICN), Chicago (ORD) and Miami (MIA) gateways and their lanes NRT–LAX, ICN–FRA, ORD–LHR, ORD–PVG, MIA–GRU. | 2.1 |
 | 5 | Year founded / real stats (shipments, countries, years), or approve keeping the stat blocks removed. Home shows only 24/7, "1 tracking ID", "5 continents" and modes. | 3.2, 3.4 |
 | 6 | Real customer testimonials + permission (Option B, CONTENT §2.10). Home shows "Our commitments". | 3.14 |
@@ -198,7 +197,7 @@ Only open items are listed. Numbers are kept stable because code and docs refer 
 | 63 | **Company number and registered office.** A UK "Ltd" normally has to show its registered name, number, registered office and place of registration on its website and documents. Owner, 2026-10-30: leave empty for now, so nothing is shown. | L, 3.1, 3.11, 3.12 |
 
 ## Decisions log
-| 2026-12-04 | Owner supplied phone and four office addresses. Phone → `PHONE`; San Diego → `HQ_ADDRESS` (footer, Legal, PDFs, Contact); Denver, Winnipeg, Frankfurt → `OFFICES` (Contact page). WhatsApp still hidden. |
+| 2026-12-04 | Owner supplied phone and four office addresses. Phone → `PHONE`; San Diego → `HQ_ADDRESS` (footer, Legal, PDFs, Contact); Denver, Winnipeg, Frankfurt → `OFFICES` (Contact page). WhatsApp uses the same number (confirmed). San Diego confirmed as head and registered office. |
 | Date | Decision |
 |---|---|
 | 2026-10-30 | **Dpost Services launch (owner):** name and legal name Dpost Services, short name Dpost Services (never just "GAW"); tagline "Speed Logistics. Delivered Worldwide." (U+2022 bullets, as printed on the logo); dpostservices.com (`www.` → root); info@dpostservices.com; tracking ID `GW` + 6 characters = 8 (2 letters, never `QR`); references `GW-TKT/INV/SL-######`, quotes keep `QR-YYYY-#####`; palette, fonts, layout, photos and every feature unchanged; new repo with fresh history, new Hostinger app, new empty DB `gawparcel.db` in `/home/<user>/gawparcel-data/`, new admin credentials; package `dpost-services`. |
